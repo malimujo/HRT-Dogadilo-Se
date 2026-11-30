@@ -74,7 +74,7 @@ async function updateM3U() {
       const tvgLogoUrl = 'https://raw.githubusercontent.com/malimujo/HRT-Dogadilo-Se/main/dogodilose.png';
 
       const m3uContent = `#EXTM3U
-#EXTINF:-1 tvg-logo="${tvgLogoUrl}" group-title="Slušaonica",${finalTitle}
+#EXTINF:-1 tvg-logo="${tvgLogoUrl}" group-title="SLUŠAONICA",${finalTitle}
 ${result.mp3}`;
 
       fs.writeFileSync('dogodilo_se.m3u', m3uContent);
